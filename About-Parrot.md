@@ -14,3 +14,7 @@ The main goals of the project:
 - Nestor Zepeda (@NZepeda)
 - Dominic Fajilan (@dfaijlan)
 - Dustin Grady
+
+## input()
+
+## sys.stdin
